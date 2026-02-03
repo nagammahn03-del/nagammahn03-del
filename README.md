@@ -1,4 +1,7 @@
 ## Hi there 👋
+I am Nagamma 
+I am currently doing internship at mindmatrix 🔭
+
 
 <!--
 **nagammahn03-del/nagammahn03-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
